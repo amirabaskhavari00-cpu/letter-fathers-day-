@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eee7d8">
+<meta name="description" content="یک نامه ویژه برای بهترین بابای دنیا">
+<title>نامه‌ای برای بابای قشنگم</title>
+<style>
+:root{--paper:#fffaf0;--paper2:#f2e7d3;--ink:#574535;--muted:#806d55;--red:#963b43;--olive:#697653;--gold:#b58d50}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--ink);font-family:Tahoma,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 50% 12%,#fffdf7 0,#eee7d8 56%,#d9cdb9 100%);overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:radial-gradient(#9b8467 .7px,transparent .7px);background-size:10px 10px}button{font:inherit}.page{width:min(920px,100%);margin:auto;padding:28px 16px 76px;text-align:center}.eyebrow{color:var(--olive);font-size:.84rem;letter-spacing:.04em}.heading{font-family:Georgia,serif;font-size:clamp(1.8rem,6vw,3rem);margin:10px 0 8px;color:#604b38}.sub{line-height:2;margin:0 auto 22px;max-width:560px;color:var(--muted)}
+/* Countdown gate */
+#countdownGate{width:min(100%,650px);margin:24px auto 34px;padding:clamp(24px,6vw,42px) 18px;background:linear-gradient(145deg,#fffaf0,#eee0c8);border:1px solid #d8c5a5;border-radius:14px;box-shadow:0 20px 50px #5b47251c;position:relative;overflow:hidden}#countdownGate:before{content:"✦";position:absolute;top:15px;right:20px;color:#c5a36b;font-size:22px;opacity:.7}#countdownGate:after{content:"✦";position:absolute;bottom:15px;left:20px;color:#c5a36b;font-size:22px;opacity:.7}.gate-icon{font-size:2.8rem;margin-bottom:8px}.gate-title{font-family:Georgia,serif;font-size:clamp(1.4rem,5vw,2rem);color:#704d35;margin:5px 0 10px}.gate-text{line-height:2;color:#786650;margin:0 auto 22px;max-width:470px}.timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;max-width:490px;margin:0 auto 18px;direction:ltr}.time-unit{background:#fffaf0;border:1px solid #ddceb4;border-radius:10px;padding:13px 5px 10px;box-shadow:0 5px 14px #69533310}.time-number{font-variant-numeric:tabular-nums;font-size:clamp(1.55rem,6vw,2.25rem);font-weight:bold;color:#8f4143;direction:ltr}.time-label{font-size:.78rem;color:#806d55;margin-top:4px}.gate-date{font-size:.9rem;color:#766149;line-height:1.9}.gate-note{font-size:.77rem;color:#98856b;margin-top:14px}
+#giftContent{display:none;animation:fadeIn .9s ease both}#giftContent.unlocked{display:block}@keyframes fadeIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.scene{position:relative;min-height:420px;display:grid;place-items:center;perspective:1100px;margin:8px auto 16px}.envelope-wrap{position:relative;width:min(88vw,520px);height:300px;filter:drop-shadow(0 22px 18px #66513b35)}.envelope{position:absolute;inset:48px 0 0;height:245px;background:linear-gradient(145deg,#fff9ed,#e9d9bd);border:1px solid #d5c2a2;border-radius:8px;overflow:visible}.env-back{position:absolute;inset:0;background:linear-gradient(145deg,#f5e9d5,#e5d2b2);border-radius:8px}.letter-peek{position:absolute;left:8%;right:8%;bottom:18px;height:195px;background:var(--paper);border:1px solid #e0cfb4;border-radius:4px;transform:translateY(0);transition:transform 1.15s cubic-bezier(.2,.8,.2,1);box-shadow:0 2px 8px #70583a20}.flap{position:absolute;z-index:5;left:0;right:0;top:0;height:150px;transform-origin:top center;transform:rotateX(0);transition:transform 1.05s cubic-bezier(.2,.75,.2,1);backface-visibility:hidden;background:linear-gradient(145deg,#f8eedc,#e8d7b9);clip-path:polygon(0 0,100% 0,50% 100%);border-top:1px solid #d8c5a5}.env-front{position:absolute;z-index:4;inset:0;background:linear-gradient(35deg,#ead9bc,#fff8eb 48%,#e7d5b6);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);border-radius:8px}.wax{position:absolute;z-index:8;left:50%;top:105px;transform:translateX(-50%);width:76px;height:76px;border-radius:50%;border:0;color:#f9e9d2;background:radial-gradient(circle at 35% 30%,#c96868,#9e343e 65%,#72232e);box-shadow:0 5px 12px #64202b55,inset 0 0 0 3px #d98b7d;cursor:pointer;transition:opacity .45s,transform .45s;font-size:1.7rem;touch-action:manipulation}.wax:after{content:"";position:absolute;inset:8px;border:1px solid #e7b5a2;border-radius:50%;opacity:.8}.seal-label{position:absolute;z-index:9;top:190px;left:0;right:0;font-size:.86rem;color:#765d45;pointer-events:none}.open .flap{transform:rotateX(180deg)}.open .wax{opacity:0;transform:translateX(-50%) scale(.5);pointer-events:none}.open .letter-peek{transform:translateY(-105px)}
+.folded{position:absolute;z-index:10;left:50%;top:80px;width:min(76%,370px);min-height:160px;padding:24px 18px;background:linear-gradient(135deg,#fffaf0,#f1e4ce);border:1px solid #ddc9a9;box-shadow:0 12px 25px #5c493327;transform:translate(-50%,35px) scale(.8);opacity:0;pointer-events:none;transition:all 1s cubic-bezier(.2,.8,.2,1);cursor:pointer;color:#6b523d;border-radius:3px;touch-action:manipulation}.open .folded{opacity:1;pointer-events:auto;transform:translate(-50%,-10px) scale(1)}.folded small{display:block;color:var(--olive);margin-top:12px}.folded .doodle{font-size:2rem;margin-bottom:8px}
+.letter-full{display:none;position:relative;width:min(100%,680px);margin:0 auto 26px;padding:clamp(22px,5vw,44px);background:linear-gradient(145deg,#fffaf0,#f4e9d6);border:1px solid #dfcfb4;box-shadow:0 18px 40px #6b553022;text-align:right;line-height:2.15;animation:paperOpen .9s cubic-bezier(.2,.8,.2,1) both}.letter-full.show{display:block}@keyframes paperOpen{0%{opacity:0;transform:translateY(35px) scaleY(.65)}100%{opacity:1;transform:translateY(0) scaleY(1)}}.letter-full h2{text-align:center;color:#8e3d3f;font-family:Georgia,serif;font-size:clamp(1.5rem,5vw,2.1rem);margin:0 0 18px}.letter-full p{margin:12px 0}.signature{text-align:left;color:#8e3d3f;font-weight:bold;margin-top:22px}.watercolor{margin:24px auto 10px;max-width:470px;padding:12px;background:#fffdf7;border:1px solid #e5d8c2;box-shadow:0 8px 20px #5d493015;text-align:center}.watercolor svg{width:100%;height:auto;display:block}.watercolor figcaption{font-size:.82rem;color:#806d55;margin-top:8px}
+.photo-card{width:min(100%,430px);margin:24px auto 10px;padding:12px 12px 22px;background:#fffdf7;box-shadow:0 10px 28px #5d493025;transform:rotate(-1deg)}.photo-card img{display:block;width:100%;height:auto;max-height:520px;object-fit:cover;object-position:center 25%}.photo-card figcaption{padding-top:13px;color:#76604a}.family-slot{display:none;margin:22px auto;max-width:560px}.family-slot img{width:100%;border:9px solid #fffaf0;box-shadow:0 8px 22px #59462b24}.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:24px 0}.btn{border:1px solid #b7a486;background:#fff9ed;color:#604b38;border-radius:999px;padding:13px 20px;cursor:pointer;box-shadow:0 5px 14px #604b3812;transition:transform .2s,background .2s;touch-action:manipulation}.btn:active{transform:scale(.97)}.btn.primary{background:var(--olive);color:white;border-color:var(--olive)}.hidden-card{display:none;width:min(100%,600px);margin:18px auto;padding:26px;background:#f8edda;border:1px dashed #bda77f;box-shadow:0 12px 28px #66513b20;line-height:2.1;animation:paperOpen .8s both}.hidden-card.show{display:block}.hidden-card h3{color:#8e3d3f;margin-top:0}.music{position:fixed;bottom:14px;left:14px;z-index:30;border:1px solid #b6a384;background:#fffaf0ed;color:#5e4b38;border-radius:999px;padding:10px 14px;box-shadow:0 5px 18px #49371f22;cursor:pointer;touch-action:manipulation}.music:disabled{opacity:.55}.footer{margin-top:36px;color:#87745d;font-size:.82rem}.hint{font-size:.8rem;color:#87745d;margin-top:10px}
+@media(max-width:480px){.page{padding:22px 13px 70px}.scene{min-height:360px}.envelope-wrap{height:260px}.envelope{top:35px;height:220px}.flap{height:132px}.wax{top:92px;width:68px;height:68px}.seal-label{top:168px}.folded{top:65px;min-height:145px}.open .letter-peek{transform:translateY(-82px)}.open .folded{transform:translate(-50%,-2px) scale(1)}.btn{padding:12px 16px}.timer{gap:6px}.time-unit{padding:11px 3px 9px}.time-label{font-size:.7rem}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="eyebrow">یک هدیه کوچک، از ته قلبم</div>
+  <h1 class="heading">برای بابای قشنگم</h1>
+  <p class="sub" id="introText">بابا جان، یک سورپرایز ویژه برات آماده کردم... ❤️</p>
+
+  <section id="countdownGate" aria-live="polite">
+    <div class="gate-icon">💌</div>
+    <h2 class="gate-title">یک نامه ویژه برای تو، بابا جان</h2>
+    <p class="gate-text">این نامه با عشق آماده شده؛ فقط کمی صبر کن تا وقت باز شدن هدیه‌ات برسه. ❤️</p>
+    <div class="timer" aria-label="زمان باقی‌مانده">
+      <div class="time-unit"><div class="time-number" id="days">۰</div><div class="time-label">روز</div></div>
+      <div class="time-unit"><div class="time-number" id="hours">۰۰</div><div class="time-label">ساعت</div></div>
+      <div class="time-unit"><div class="time-number" id="minutes">۰۰</div><div class="time-label">دقیقه</div></div>
+      <div class="time-unit"><div class="time-number" id="seconds">۰۰</div><div class="time-label">ثانیه</div></div>
+    </div>
+    <div class="gate-date">سه‌شنبه، ۱ دی ۱۴۰۵<br>ساعت ۱۳:۰۰ به وقت تهران</div>
+    <div class="gate-note">تا آن لحظه، راز داخل پاکت پیش خودم می‌مونه...</div>
+  </section>
+
+  <section id="giftContent">
+    <p class="sub">بابا جان، وقتشه هدیه‌ات رو باز کنی...<br>اول مهر قرمز رو لمس کن. 🌹</p>
+    <section class="scene" aria-label="پاکت نامه روز پدر">
+      <div class="envelope-wrap" id="envelopeWrap">
+        <div class="envelope"><div class="env-back"></div><div class="letter-peek"></div><div class="flap"></div><div class="env-front"></div>
+          <button class="wax" id="sealButton" aria-label="باز کردن مهر نامه">♥</button>
+          <div class="seal-label" id="sealLabel">برای باز کردن نامه، روی مهر بزن</div>
+        </div>
+        <button class="folded" id="foldedButton" aria-label="باز کردن نامه تاخورده"><div class="doodle">🌿 ☀️ ❤️</div><strong>یک نامه از طرف پسرت</strong><small>برای خواندن، روی کاغذ بزن</small></button>
+      </div>
+    </section>
+    <article class="letter-full" id="mainLetter">
+      <h2>پدر قشنگم، روزت مبارک ❤️</h2>
+      <p>بابای عزیزم،</p>
+      <p>شاید هیچ‌وقت نتونسته باشم اون‌طور که باید، ازت تشکر کنم؛ اما می‌خوام بدونی که چقدر بودنت برام ارزشمنده.</p>
+      <p>ممنونم برای تمام روزهایی که خسته بودی اما باز هم برای آرامش و خوشحالی ما تلاش کردی؛ برای تمام نگرانی‌هایی که به زبون نیاوردی، برای سختی‌هایی که به جون خریدی و برای محبت‌هایی که شاید گاهی اون‌طور که باید، قدرشون رو ندونستم.</p>
+      <p>تو برای من فقط یک پدر نیستی؛ تکیه‌گاه و دلگرمی خانواده‌ای. خیلی از چیزهایی که امروز دارم، نتیجه زحمت‌ها، صبوری و مهربونی توئه.</p>
+      <p>آرزو می‌کنم همیشه سالم، دلت آروم و لبت خندون باشه. امیدوارم من هم بتونم با رفتار و موفقیتم، ذره‌ای از زحمت‌هات رو جبران کنم و باعث افتخارت باشم.</p>
+      <p>دوستت دارم؛ بیشتر از چیزی که شاید بتونم با کلمه‌ها بگم.</p>
+      <div class="signature">روزت مبارک، بهترین بابای دنیا<br>با عشق، پسرت ❤️</div>
+      <figure class="watercolor" aria-label="نقاشی آبرنگی خانواده در کنار کوه و خورشید">
+        <svg viewBox="0 0 620 250" role="img" aria-label="نقاشی ساده آبرنگی کوه، خورشید و خانواده">
+          <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e8e7d3"/><stop offset="1" stop-color="#f8edda"/></linearGradient></defs>
+          <rect width="620" height="250" rx="8" fill="url(#sky)"/>
+          <circle cx="490" cy="62" r="34" fill="#e9b86e" opacity=".8"/>
+          <path d="M0 180 L150 62 L275 178 L385 83 L620 190 L620 250 L0 250Z" fill="#a9b49a" opacity=".78"/>
+          <path d="M85 250 Q160 170 260 220 Q360 165 470 235 L530 250Z" fill="#7f936d" opacity=".8"/>
+          <path d="M125 86 L150 62 L177 92 L158 84 L149 94 L140 83Z" fill="#fffaf0" opacity=".9"/>
+          <g stroke="#6e5948" stroke-width="5" stroke-linecap="round" fill="none"><path d="M265 170 Q265 140 265 118 M265 126 Q245 112 238 122 M265 130 Q283 110 292 120"/><path d="M330 185 L330 145 M330 153 Q313 139 306 150 M330 155 Q347 139 354 151"/><path d="M385 190 L385 155 M385 163 Q370 150 363 160 M385 164 Q400 150 407 160"/></g>
+          <g fill="#a75c52"><circle cx="265" cy="106" r="13"/><circle cx="330" cy="134" r="11"/><circle cx="385" cy="144" r="11"/></g>
+          <path d="M245 190 Q265 166 285 190 L293 230 L238 230Z" fill="#7b6654"/><path d="M313 200 Q330 180 347 200 L352 232 L307 232Z" fill="#b58d50"/><path d="M369 207 Q385 190 401 207 L406 232 L364 232Z" fill="#8c9a76"/>
+          <path d="M40 218 Q100 200 155 218 M450 225 Q510 205 580 222" stroke="#b58d50" stroke-width="3" fill="none" opacity=".6"/>
+        </svg>
+        <figcaption>خانواده؛ قشنگ‌ترین قصه زندگی ❤️</figcaption>
+      </figure>
+      <figure class="photo-card"><img src="assets/father-main.webp" alt="عکس بابا" loading="lazy"><figcaption>قهرمان من؛ به داشتن تو افتخار می‌کنم.</figcaption></figure>
+      <div class="family-slot" id="familySlot"><img src="assets/family-photo.webp" alt="خاطره خانوادگی" loading="lazy"><p>قشنگ‌ترین خاطره‌ها، کنار خانواده ساخته می‌شن. ❤️</p></div>
+      <div class="actions"><button class="btn primary" id="secretButton">💌 باز کردن نامه مخفی</button><button class="btn" id="cardButton">🎁 دیدن کارت هدیه</button></div>
+      <section class="hidden-card" id="secretLetter"><h3>یک حرف خصوصی برای خودت، بابا...</h3><p>بابا جان، شاید همیشه نتونم احساسم رو به زبون بیارم، اما بدون که بودنت برای من آرامش بزرگیه. ممنونم که همیشه برای ما تلاش کردی. دلم می‌خواد سال‌های سال سالم و کنارمون باشی. دوستت دارم، قهرمان همیشگی من. ❤️</p></section>
+      <section class="hidden-card" id="giftCard"><h3>یک قول از طرف من 🌷</h3><p>قول می‌دم بیشتر تلاش کنم، قدر لحظه‌هامون رو بدونم و کاری کنم لبخند رضایت روی صورتت بشینه. این هدیه کوچیک، نشونه گوشه‌ای از عشق و قدردانی منه.</p><strong>روز پدر مبارک بابای مهربونم!</strong></section>
+    </article>
+  </section>
+  <p class="hint" id="bottomHint">این هدیه در زمان مشخص‌شده باز می‌شه، بابا جان.</p>
+  <div class="footer">با عشق ساخته شده برای بهترین بابای دنیا</div>
+</main>
+<audio id="bgMusic" src="music/father-song.mp3" loop preload="none"></audio>
+<button class="music" id="musicButton" type="button" style="display:none">♫ پخش آهنگ</button>
+<script>
+// زمان باز شدن: ۱ دی ۱۴۰۵، ساعت ۱۳:۰۰ به وقت تهران (UTC+03:30)
+const UNLOCK_AT = new Date('2026-12-22T13:00:00+03:30').getTime();
+const gate = document.getElementById('countdownGate');
+const gift = document.getElementById('giftContent');
+const bottomHint = document.getElementById('bottomHint');
+let timer = null;
+const faDigits = n => String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+function unlockGift(){
+  gate.style.display='none'; gift.classList.add('unlocked');
+  document.getElementById('introText').textContent='بابا جان، این هدیه از ته قلبم برای توئه. ❤️';
+  bottomHint.textContent='حالا می‌تونی مهر پاکت رو باز کنی و نامه‌ات رو بخونی.';
+  document.getElementById('musicButton').style.display='block';
+}
+function updateCountdown(){
+  const left=UNLOCK_AT-Date.now();
+  if(left<=0){unlockGift();if(timer)clearInterval(timer);return;}
+  const total=Math.floor(left/1000);
+  const d=Math.floor(total/86400),h=Math.floor((total%86400)/3600),m=Math.floor((total%3600)/60),s=total%60;
+  document.getElementById('days').textContent=faDigits(d);
+  document.getElementById('hours').textContent=faDigits(String(h).padStart(2,'0'));
+  document.getElementById('minutes').textContent=faDigits(String(m).padStart(2,'0'));
+  document.getElementById('seconds').textContent=faDigits(String(s).padStart(2,'0'));
+}
+updateCountdown();timer=setInterval(updateCountdown,1000);
+const wrap=document.getElementById('envelopeWrap'),seal=document.getElementById('sealButton'),folded=document.getElementById('foldedButton'),letter=document.getElementById('mainLetter'),music=document.getElementById('bgMusic'),musicButton=document.getElementById('musicButton');
+seal.addEventListener('click',()=>{wrap.classList.add('open');document.getElementById('sealLabel').textContent='نامه‌ات آماده است...';});
+folded.addEventListener('click',()=>{letter.classList.add('show');folded.style.opacity='0';folded.style.pointerEvents='none';bottomHint.textContent='هر وقت خواستی، نامه مخفی و کارت هدیه رو هم باز کن ❤️';setTimeout(()=>letter.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}),180)});
+document.getElementById('secretButton').addEventListener('click',()=>{const el=document.getElementById('secretLetter');el.classList.toggle('show');if(el.classList.contains('show'))el.scrollIntoView({behavior:'smooth',block:'center'})});
+document.getElementById('cardButton').addEventListener('click',()=>{const el=document.getElementById('giftCard');el.classList.toggle('show');if(el.classList.contains('show'))el.scrollIntoView({behavior:'smooth',block:'center'})});
+musicButton.addEventListener('click',async()=>{if(music.paused){try{await music.play();musicButton.textContent='Ⅱ توقف آهنگ'}catch(e){musicButton.textContent='♫ فایل آهنگ را اضافه کن'}}else{music.pause();musicButton.textContent='♫ پخش آهنگ'}});
+const familyImage=new Image();familyImage.src='assets/family-photo.webp';familyImage.onload=()=>{document.getElementById('familySlot').style.display='block'};
+</script>
+</body>
+</html>
